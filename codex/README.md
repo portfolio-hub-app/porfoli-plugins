@@ -1,6 +1,6 @@
 # Porfoli Plugin
 
-**The smartest way to manage your money.** Connect your **Porfoli** account directly to **Antigravity**, **Claude Code / claude.ai**, and **OpenAI Codex / ChatGPT** over the hosted Porfoli MCP server (`https://mcp.porfoli.com/mcp`) using OAuth 2.1 with PKCE.
+**The smartest way to manage your money.** Connect your **Porfoli** account directly to **Antigravity**, **Claude Code / claude.ai**, **OpenAI Codex / ChatGPT**, and **Cursor** over the hosted Porfoli MCP server (`https://mcp.porfoli.com/mcp`) using OAuth 2.1 with PKCE.
 
 Connect your brokerage account, discover top investors and open due-diligence research, invest in and stay synced with other people's verified portfolios, or run your own transparent portfolio like a fund manager so others can see your holdings, read your research, and follow your updates.
 
@@ -35,6 +35,11 @@ agy plugin install https://github.com/portfolio-hub-app/porfoli-plugins
 
 ### OpenAI Codex & ChatGPT
 Install the **Porfoli** app/plugin from the OpenAI Apps & Plugin Directory or upload the packaged Codex bundle (`porfoli-codex.zip`).
+
+### Cursor
+- **Cursor Marketplace:** Install the **Porfoli** plugin from the Cursor Marketplace (`cursor.com/marketplace`).
+- **One-click MCP install deeplink:** Open `cursor://anysphere.cursor-deeplink/mcp/install?name=porfoli&config=eyJ1cmwiOiJodHRwczovL21jcC5wb3Jmb2xpLmNvbS9tY3AifQ%3D%3D` in Cursor.
+- **Manual `.cursor/mcp.json`:** Add `{"mcpServers":{"porfoli":{"url":"https://mcp.porfoli.com/mcp"}}}` to `.cursor/mcp.json` or `~/.cursor/mcp.json`.
 
 ## Documentation & Support
 
