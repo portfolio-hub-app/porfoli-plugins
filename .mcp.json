@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "porfoli": {
+      "type": "http",
+      "url": "https://mcp.porfoli.com/mcp"
+    }
+  }
+}

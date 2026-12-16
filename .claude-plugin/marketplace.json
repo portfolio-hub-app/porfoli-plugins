@@ -1,0 +1,31 @@
+{
+  "name": "porfoli-plugins",
+  "description": "Official Porfoli plugin marketplace — the smartest way to manage your money with connected brokers, verified portfolios, and open due diligence.",
+  "owner": {
+    "name": "Porfoli",
+    "email": "admin@porfoli.com"
+  },
+  "plugins": [
+    {
+      "name": "porfoli",
+      "source": "./",
+      "description": "The smartest way to manage your money. Connect your broker, discover open research, invest in verified portfolios, and manage your own transparent portfolio.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Porfoli",
+        "url": "https://porfoli.com"
+      },
+      "homepage": "https://porfoli.com/developers/mcp",
+      "repository": "https://github.com/portfolio-hub-app/porfoli-plugins",
+      "license": "MIT",
+      "keywords": [
+        "porfoli",
+        "investing",
+        "portfolio",
+        "finance",
+        "stocks",
+        "mcp"
+      ]
+    }
+  ]
+}

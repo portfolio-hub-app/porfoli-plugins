@@ -1,0 +1,18 @@
+{
+  "name": "porfoli",
+  "displayName": "Porfoli",
+  "version": "1.0.0",
+  "description": "The smartest way to manage your money. Connect your broker, discover open research, invest in verified portfolios, and manage your own transparent portfolio.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Porfoli",
+    "url": "https://porfoli.com"
+  },
+  "homepage": "https://porfoli.com/developers/mcp",
+  "repository": "https://github.com/portfolio-hub-app/porfoli-plugins",
+  "suggestedPrompts": [
+    "Show me top verified portfolios on Porfoli and compare their holdings, returns, and due diligence",
+    "Analyze my connected brokerage portfolio for concentration risk, performance, and upcoming earnings",
+    "Research NVDA with Porfoli financials and due diligence, then help me decide how to size it in my portfolio"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "name": "porfoli",
+  "version": "1.0.0",
+  "description": "The smartest way to manage your money. Connect your broker, discover open research, invest in verified portfolios, and manage your own transparent portfolio.",
+  "author": {
+    "name": "Porfoli",
+    "url": "https://porfoli.com"
+  },
+  "homepage": "https://porfoli.com/developers/mcp",
+  "repository": "https://github.com/portfolio-hub-app/porfoli-plugins",
+  "license": "MIT",
+  "keywords": [
+    "porfoli",
+    "investing",
+    "portfolio",
+    "finance",
+    "stocks",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Porfoli",
+    "shortDescription": "The smartest way to manage your money — broker sync, verified portfolios, and open research",
+    "longDescription": "Connect your brokerage account over OAuth 2.1, discover top investors and open due-diligence research, invest in and stay synced with verified portfolios, or run your own transparent portfolio like a fund manager so others can follow your holdings, research, and updates.",
+    "developerName": "Porfoli",
+    "category": "Finance",
+    "logo": "./assets/logo.svg",
+    "defaultPrompt": [
+      "Show me top verified portfolios on Porfoli and compare their holdings, returns, and due diligence",
+      "Analyze my connected brokerage portfolio for concentration risk, performance, and upcoming earnings",
+      "Research NVDA with Porfoli financials and due diligence, then help me decide how to size it in my portfolio"
+    ]
+  }
+}
